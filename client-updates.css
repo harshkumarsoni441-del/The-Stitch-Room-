@@ -1,0 +1,22 @@
+/* Hide the old, unverified timeline until the business supplies its milestones. */
+.unverified-timeline { display: none; }
+
+@media (max-width: 700px) {
+  .comparison-wrapper { overflow: visible; border: 0; box-shadow: none; background: transparent; }
+  .comparison-table, .comparison-table tbody { display: block; width: 100%; }
+  .comparison-table thead { display: none; }
+  .comparison-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); width: 100%; margin-bottom: 1rem; overflow: hidden; background: #fff; border: 1px solid var(--border-color); border-radius: 16px; box-shadow: 0 8px 24px rgba(31,47,39,.07); }
+  .comparison-table td { display: block; width: auto; box-sizing: border-box; padding: 1rem .9rem; min-width: 0; overflow-wrap: break-word; line-height: 1.5; font-size: .9rem; border: 0; }
+  .comparison-table td:first-child { grid-column: 1 / -1; padding: .85rem 1rem; font-size: 1rem; font-weight: 700; background: var(--bg-muted); border-bottom: 1px solid var(--border-color); }
+  .comparison-table td:nth-child(2)::before, .comparison-table td:nth-child(3)::before { display: block; min-height: 2.6em; margin-bottom: .5rem; font-weight: 700; font-size: .7rem; line-height: 1.3; text-transform: uppercase; letter-spacing: .035em; }
+  .comparison-table td:nth-child(2)::before { content: 'Standard market suppliers'; }
+  .comparison-table td:nth-child(3)::before { content: 'The Stitch Room standard'; color: var(--color-primary); }
+  .comparison-table td:nth-child(3) { background: #fff8f4; border-left: 1px solid #ead8cc; }
+  .comparison-table td > div { gap: .4rem !important; }
+}
+@media (max-width: 360px) {
+  .comparison-table tr { grid-template-columns: 1fr; }
+  .comparison-table td:first-child { grid-column: auto; }
+  .comparison-table td:nth-child(2)::before, .comparison-table td:nth-child(3)::before { min-height: 0; }
+  .comparison-table td:nth-child(3) { border-left: 0; border-top: 1px solid #ead8cc; }
+}

@@ -1,0 +1,40 @@
+/* Motion and small interaction details for The Stitch Room. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-content { animation: stitch-arrive .8s cubic-bezier(.2,.7,.2,1) both; }
+  .hero-visual-card { animation: stitch-image-in 1s cubic-bezier(.2,.7,.2,1) .12s both; }
+  .page-hero-banner h1, .page-hero-banner p { animation: stitch-arrive .8s cubic-bezier(.2,.7,.2,1) both; }
+  .uniform-line-card, .stats-overview-card, .horizontal-card-item, .testimonial-luxury-card, .b2b-cta-card {
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .uniform-line-card:hover, .stats-overview-card:hover, .horizontal-card-item:hover, .testimonial-luxury-card:hover {
+    transform: translateY(-5px); box-shadow: 0 18px 40px rgba(15,23,42,.12);
+  }
+  .uniform-line-img, .hero-main-img, .b2b-cta-img { transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+  .uniform-line-card:hover .uniform-line-img, .hero-visual-card:hover .hero-main-img, .b2b-cta-card:hover .b2b-cta-img { transform: scale(1.035); }
+  .btn { transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .badge-tag { transition: box-shadow .3s ease, background-color .3s ease; }
+  .uniform-line-card:hover .badge-tag { box-shadow: 0 4px 16px rgba(201,117,80,.18); }
+  .nav-menu a, .admin-content button { transition: color .2s ease, background-color .2s ease, box-shadow .2s ease; }
+  @keyframes stitch-arrive { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes stitch-image-in { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+:focus-visible { outline: 3px solid #c97550; outline-offset: 3px; }
+.uniform-line-card { overflow: hidden; }
+.comparison-wrapper { max-width: 100%; }
+.comparison-table td, .comparison-table th { vertical-align: top; }
+.btn:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #c97550; outline-offset: 3px; }
+.admin-demo-notice { margin: 1rem 1.5rem; padding: .9rem 1rem; border: 1px solid #e8cbbd; border-radius: 12px; background: #fff5ee; color: #743d2c; line-height: 1.5; font-size: .9rem; }
+.admin-content { min-width: 0; }
+.admin-content table { border-collapse: collapse; }
+.admin-content tbody tr { transition: background-color .2s ease; }
+.admin-content tbody tr:hover { background-color: #fbf5f1; }
+.admin-content input:focus, .admin-content select:focus { outline: 2px solid #c97550; outline-offset: 2px; }
+@media (max-width: 700px) {
+  .admin-demo-notice { margin: .8rem; }
+  .admin-content { overflow-x: auto; }
+  .admin-content table { min-width: 700px; }
+}

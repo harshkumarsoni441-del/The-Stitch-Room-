@@ -1,0 +1,1 @@
+import{j as e}from"./framer-B41Z5vKO.js?v=7";function Preview(){return e.jsxs("main",{style:{maxWidth:"800px",margin:"6rem auto",padding:"2rem"},children:[e.jsx("h1",{children:"Customer portal"}),e.jsx("p",{children:"Order tracking is not available in this preview. Please contact The Stitch Room for an update."})]})}export{Preview as default};

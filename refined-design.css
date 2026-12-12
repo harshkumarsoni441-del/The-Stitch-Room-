@@ -1,0 +1,59 @@
+/* A warmer editorial identity for The Stitch Room. */
+:root {
+  --color-primary: #a95437;
+  --color-primary-hover: #873f2a;
+  --color-secondary: #182b2b;
+  --color-secondary-light: #28403c;
+  --bg-page: #f8f5ee;
+  --bg-muted: #f1ebe1;
+  --border-color: #e5ddd0;
+  --text-main: #273a38;
+  --text-muted: #667571;
+}
+body { background: var(--bg-page); color: var(--text-main); }
+.site-navbar { background: rgba(250,248,243,.94); border-bottom: 1px solid rgba(78,76,62,.11); }
+.brand-name { letter-spacing: -.035em; }
+.brand-tag { letter-spacing: .1em; }
+.hero-section {
+  background: radial-gradient(ellipse at 80% 22%, rgba(194,153,114,.15), transparent 38%),
+              radial-gradient(ellipse at 5% 95%, rgba(99,132,110,.12), transparent 38%), #f8f5ee;
+}
+.hero-section::before { opacity: .18; }
+.hero-headline { letter-spacing: -.045em; line-height: 1.08; max-width: 700px; }
+.hero-gradient-text { background: linear-gradient(115deg,#9b482f,#c9744d 55%,#92523a); background-clip: text; -webkit-background-clip: text; }
+.hero-subtext { color: #52635e; max-width: 530px; }
+.hero-main-img-wrap { border: 6px solid #fff; border-radius: 26px; box-shadow: 0 24px 60px rgba(31,47,39,.18); }
+.hero-main-img { object-position: center 36%; }
+.floating-stat-badge { border-radius: 16px; box-shadow: 0 14px 35px rgba(30,43,35,.14); }
+.btn { min-height: 48px; font-weight: 700; letter-spacing: .005em; }
+.btn-primary { background: #a95437; box-shadow: 0 8px 20px rgba(140,70,42,.22); }
+.btn-primary:hover { background: #873f2a; }
+.btn-outline { border-color: #cfc7ba; }
+.btn-outline:hover { background: #fff; border-color: #a95437; }
+.marquee-ribbon { background-color: #1c3430; }
+.stats-overview-card { background: #fff; border-radius: 18px; box-shadow: 0 8px 28px rgba(31,47,39,.045); }
+.stats-overview-num { letter-spacing: -.05em; }
+.badge-tag { letter-spacing: .08em; }
+.section-title, .section-header h2 { letter-spacing: -.035em; line-height: 1.12; }
+.section-desc { color: #5d6d67; line-height: 1.7; }
+.uniform-line-card { border-radius: 20px; box-shadow: 0 12px 32px rgba(31,47,39,.07); }
+.uniform-line-img-wrap { height: 230px; }
+.uniform-line-img { object-position: center 32%; }
+.comparison-wrapper { border-radius: 20px; box-shadow: 0 16px 45px rgba(31,47,39,.07); }
+.comparison-table th { color: #243d37; }
+.b2b-cta-card { border-radius: 24px; overflow: hidden; }
+.page-hero-banner { background-position: center 38%; }
+@media (max-width: 700px) {
+  .container { padding-left: 1.15rem; padding-right: 1.15rem; }
+  .hero-section { padding-top: 2.3rem; padding-bottom: 3.5rem; }
+  .hero-grid { gap: 2.6rem; }
+  .hero-headline { font-size: clamp(2.35rem, 9vw, 3.4rem); line-height: 1.08; }
+  .hero-subtext { font-size: 1rem; line-height: 1.7; }
+  .hero-cta-group { gap: .75rem; margin-bottom: 1.8rem; }
+  .hero-main-img { height: 390px; }
+  .floating-stat-badge { left: .6rem; bottom: -.8rem; }
+  .stats-overview-card { padding: 1.35rem .9rem; }
+  .stats-overview-num { font-size: 2rem; }
+  .uniform-line-img-wrap { height: 230px; }
+  .comparison-wrapper { box-shadow: none; }
+}
