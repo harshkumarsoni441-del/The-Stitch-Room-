@@ -1,0 +1,13 @@
+.fabric-brands { padding: 3.5rem 0; overflow: hidden; background: #fffdfa; border-bottom: 1px solid #e5ddd0; }
+.fabric-brands-inner { max-width: 1240px; margin: auto; padding: 0 1.5rem; }
+.fabric-brands-kicker { color: #a95437; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; }
+.fabric-brands h2 { color: #182b2b; margin: .5rem 0 .6rem; font-size: clamp(1.65rem,3vw,2.45rem); letter-spacing: -.035em; }
+.fabric-brands p { color: #5d6d67; margin: 0 0 1.8rem; line-height: 1.6; }
+.fabric-brand-window { overflow: hidden; mask-image: linear-gradient(to right,transparent,#000 4%,#000 96%,transparent); }
+.fabric-brand-track { display: flex; width: max-content; animation: fabric-scroll 42s linear infinite; }
+.fabric-brand-group { display: flex; flex-shrink: 0; align-items: center; gap: .85rem; padding-right: .85rem; }
+.fabric-brand-name { display: grid; place-items: center; min-width: 160px; min-height: 76px; padding: .8rem 1.2rem; border: 1px solid #e5ddd0; border-radius: 14px; background: #f8f5ee; color: #263d37; font-family: var(--font-heading); font-size: 1rem; font-weight: 700; text-align: center; white-space: nowrap; }
+.fabric-brand-window:hover .fabric-brand-track { animation-play-state: paused; }
+@keyframes fabric-scroll { to { transform: translateX(-50%); } }
+@media (max-width:700px) { .fabric-brands { padding: 2.7rem 0; } .fabric-brands-inner { padding: 0 1.15rem; } .fabric-brand-name { min-width: 140px; min-height: 68px; } }
+@media (prefers-reduced-motion:reduce) { .fabric-brand-track { animation: none; } .fabric-brand-window { overflow-x: auto; mask-image: none; } .fabric-brand-group[aria-hidden="true"] { display: none; } }
